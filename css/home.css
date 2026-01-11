@@ -55,6 +55,31 @@ main {
     height: 50px;
 }
 
+.cabecalho__opcoes {
+    display: flex;
+    
+}
+
+#busca {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    margin-right: 0.5rem;
+    border-radius: 1rem;
+    border: none;
+}
+
+#btnPesquisar {
+    border: none;
+    background-color: #444;
+    padding: 0.3rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+#btnPesquisar:hover {
+  background-color: #409ecd;
+}
+
 .material-symbols-outlined {
     color: white;
     font-size: 48px

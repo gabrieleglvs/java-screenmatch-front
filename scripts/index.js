@@ -7,7 +7,15 @@ const elementos = {
     series: document.querySelector('[data-name="series"]')
 };
 
-// Função para criar a lista de filmes
+const buscaEl = document.querySelector('#busca');
+const btnPerquisarEl = document.querySelector('#btnPesquisar');
+
+console.log(buscaEl);
+console.log(btnPerquisarEl);
+
+btnPerquisarEl.addEventListener('click', () => {
+    console.log(buscaEl.value);
+})
 
 // Função para criar a lista de filmes
 function criarListaFilmes(elemento, dados) {
@@ -81,7 +89,7 @@ function geraSeries() {
         .then(data => {
             criarListaFilmes(elementos.top5, data[0]);
             criarListaFilmes(elementos.lancamentos, data[1]);
-            criarListaFilmes(elementos.series, data[2].slice(0, 5));
+            criarListaFilmes(elementos.series, data[2].slice(0, 10));
         })
         .catch(error => {
             lidarComErro("Ocorreu um erro ao carregar os dados.");
