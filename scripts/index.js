@@ -15,6 +15,15 @@ console.log(btnPerquisarEl);
 
 btnPerquisarEl.addEventListener('click', () => {
     console.log(buscaEl.value);
+    let nomeSerie = buscaEl.value;
+
+    getDados(`/series/${nomeSerie}`)
+    .then(data => {
+            console.log(data);
+        })
+        .catch(error => {
+            console.error('Erro ao obter informações da série:', error);
+        });
 })
 
 // Função para criar a lista de filmes
